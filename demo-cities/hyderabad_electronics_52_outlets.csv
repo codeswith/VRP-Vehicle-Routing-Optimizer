@@ -1,0 +1,58 @@
+id,name,type,lat,lon,demand,tw_start,tw_end,service_min,parent
+S1,Patancheru Electronics Assembly Plant,supplier,17.533,78.264,0,,,,
+S2,Shamshabad Air-Cargo Warehouse,supplier,17.2403,78.4294,0,,,,
+D1,Kukatpally DC - North-West,depot,17.4948,78.3996,0,05:00,21:00,,S1
+D2,Uppal DC - East,depot,17.4,78.56,0,05:00,21:00,,S2
+D3,Gachibowli DC - IT Corridor,depot,17.4401,78.3489,0,05:00,21:00,,S2
+C001,Distributor Hub - SR Nagar,customer,17.44,78.44,59,08:00,16:00,25,D1
+C002,Electronics Retail Store - Uppal,customer,17.4058,78.5591,15,10:00,14:00,20,D2
+C003,Electronics Retail Store - Secunderabad,customer,17.4399,78.4983,19,10:00,20:00,15,D2
+C004,Mall Kiosk - Lingampally,customer,17.493,78.318,8,10:00,13:00,10,D3
+C005,Electronics Retail Store - Yousufguda,customer,17.435,78.425,19,11:00,17:00,20,D1
+C006,Electronics Retail Store - Mehdipatnam,customer,17.395,78.44,25,10:00,20:00,15,D3
+C007,Electronics Retail Store - Gachibowli,customer,17.4401,78.3489,10,10:00,20:00,20,D3
+C008,Authorised Service Centre - Pragathi Nagar,customer,17.519,78.388,6,10:00,16:00,15,D1
+C009,Electronics Retail Store - Secunderabad Paradise,customer,17.441,78.487,10,11:00,17:00,15,D2
+C010,Mall Kiosk - Boduppal,customer,17.414,78.583,6,10:00,13:00,10,D2
+C011,Distributor Hub - Ghatkesar,customer,17.44,78.685,64,08:00,16:00,30,D2
+C012,Authorised Service Centre - Bowenpally,customer,17.47,78.475,10,10:00,16:00,15,D1
+C013,Mall Kiosk - Saroornagar,customer,17.35,78.53,8,11:00,15:00,10,D2
+C014,Electronics Retail Store - Manikonda,customer,17.403,78.387,12,10:00,14:00,20,D3
+C015,Mall Kiosk - Tolichowki,customer,17.4,78.41,8,10:00,13:00,10,D3
+C016,Electronics Retail Store - Shamshabad,customer,17.26,78.39,27,10:00,14:00,20,D3
+C017,Mall Kiosk - LB Nagar,customer,17.3457,78.5522,7,10:00,13:00,10,D2
+C018,Mall Kiosk - Habsiguda,customer,17.41,78.545,7,11:00,15:00,10,D2
+C019,Mall Kiosk - Koti,customer,17.385,78.48,4,11:00,15:00,10,D2
+C020,Electronics Retail Store - Tarnaka,customer,17.429,78.532,29,11:00,17:00,20,D2
+C021,Mall Kiosk - Nagole,customer,17.39,78.56,9,10:00,13:00,10,D2
+C022,Distributor Hub - Financial District,customer,17.418,78.342,37,08:00,16:00,30,D3
+C023,Authorised Service Centre - Madhapur,customer,17.4483,78.3915,8,09:00,13:00,15,D3
+C024,Electronics Retail Store - Sanath Nagar,customer,17.456,78.44,23,11:00,17:00,15,D1
+C025,Electronics Retail Store - Somajiguda,customer,17.425,78.458,23,11:00,17:00,15,D1
+C026,Electronics Retail Store - Nizampet,customer,17.516,78.382,29,10:00,14:00,20,D1
+C027,Distributor Hub - Kondapur,customer,17.46,78.364,55,08:00,16:00,30,D3
+C028,Electronics Retail Store - Begumpet,customer,17.444,78.467,22,10:00,14:00,15,D1
+C029,Electronics Retail Store - Abids,customer,17.39,78.475,27,10:00,14:00,20,D2
+C030,Authorised Service Centre - Kothapet,customer,17.368,78.54,8,09:00,13:00,15,D2
+C031,Electronics Retail Store - Chandanagar,customer,17.493,78.33,27,10:00,20:00,20,D3
+C032,Electronics Retail Store - Banjara Hills,customer,17.4156,78.4347,21,10:00,20:00,15,D1
+C033,Authorised Service Centre - Bachupally,customer,17.544,78.365,11,10:00,16:00,15,D1
+C034,Electronics Retail Store - Miyapur,customer,17.4967,78.359,19,11:00,17:00,15,D1
+C035,Mall Kiosk - Kompally,customer,17.536,78.487,3,11:00,15:00,10,D1
+C036,Electronics Retail Store - Balanagar,customer,17.471,78.44,18,11:00,17:00,20,D1
+C037,Authorised Service Centre - Rajendranagar,customer,17.32,78.4,16,10:00,16:00,15,D3
+C038,Electronics Retail Store - Alwal,customer,17.5,78.51,21,10:00,20:00,20,D1
+C039,Electronics Retail Store - Kukatpally,customer,17.4849,78.4138,15,10:00,20:00,20,D1
+C040,Distributor Hub - Ameerpet,customer,17.4375,78.4483,56,08:00,16:00,25,D1
+C041,Electronics Retail Store - HITEC City,customer,17.4435,78.3772,21,11:00,17:00,20,D3
+C042,Mall Kiosk - Hayathnagar,customer,17.329,78.604,9,10:00,13:00,10,D2
+C043,Electronics Retail Store - Charminar,customer,17.3616,78.4747,27,10:00,20:00,20,D2
+C044,Mall Kiosk - Attapur,customer,17.368,78.429,3,10:00,13:00,10,D3
+C045,Mall Kiosk - Jubilee Hills,customer,17.4325,78.407,5,10:00,13:00,10,D3
+C046,Mall Kiosk - Narsingi,customer,17.39,78.36,3,11:00,15:00,10,D3
+C047,Electronics Retail Store - Moosapet,customer,17.465,78.425,14,10:00,14:00,20,D1
+C048,Distributor Hub - Film Nagar,customer,17.415,78.41,65,08:00,16:00,25,D3
+C049,Electronics Retail Store - Malkajgiri,customer,17.45,78.528,21,11:00,17:00,15,D2
+C050,Mall Kiosk - Medchal,customer,17.63,78.481,6,11:00,15:00,10,D1
+C051,Electronics Retail Store - Dilsukhnagar,customer,17.3688,78.5247,18,11:00,17:00,15,D2
+C052,Mall Kiosk - Mallapur,customer,17.48,78.58,8,10:00,13:00,10,D2

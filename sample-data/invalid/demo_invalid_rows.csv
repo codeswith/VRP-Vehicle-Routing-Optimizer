@@ -1,0 +1,7 @@
+id,name,type,lat,lon,demand,tw_start,tw_end,service_min,parent
+D1,Test DC,depot,28.50,77.08,0,05:00,21:00,,
+C1,Store A,customer,28.61,77.20,20,09:00,13:00,10,
+C2,Store B,customer,95.50,77.30,15,09:00,13:00,10,
+C3,Store C,customer,28.70,abc,10,09:00,13:00,10,
+C4,Store D,customer,28.55,77.25,-5,09:00,13:00,10,
+C5,Store E,customer,28.58,77.21,12,15:00,10:00,10,

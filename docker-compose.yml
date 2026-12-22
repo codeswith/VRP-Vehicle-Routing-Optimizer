@@ -1,0 +1,42 @@
+# Infrastructure for local development: PostgreSQL (relational store + full-text index for RAG)
+# and Neo4j (supply-chain graph). The API and web app run on the host (see README).
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: vrp-postgres
+    environment:
+      POSTGRES_USER: vrp
+      POSTGRES_PASSWORD: vrp
+      POSTGRES_DB: vrp
+    ports:
+      - "5433:5432"          # 5433 on the host so it never collides with a local Postgres on 5432
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U vrp -d vrp"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  neo4j:
+    image: neo4j:5.26-community
+    container_name: vrp-neo4j
+    environment:
+      NEO4J_AUTH: neo4j/vrp-neo4j-pass
+      NEO4J_server_memory_heap_initial__size: 256m
+      NEO4J_server_memory_heap_max__size: 512m
+      NEO4J_server_memory_pagecache_size: 256m
+    ports:
+      - "7474:7474"          # Neo4j Browser  http://localhost:7474
+      - "7687:7687"          # Bolt
+    volumes:
+      - neo4jdata:/data
+    healthcheck:
+      test: ["CMD-SHELL", "cypher-shell -u neo4j -p vrp-neo4j-pass 'RETURN 1' || exit 1"]
+      interval: 8s
+      timeout: 6s
+      retries: 25
+
+volumes:
+  pgdata:
+  neo4jdata:

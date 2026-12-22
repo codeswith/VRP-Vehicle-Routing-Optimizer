@@ -1,0 +1,52 @@
+id,name,type,lat,lon,demand,tw_start,tw_end,service_min,parent
+S1,Chakan Auto-Components Plant,supplier,18.76,73.86,0,,,,
+S2,Ranjangaon MIDC Warehouse,supplier,18.713,74.24,0,,,,
+D1,Pimpri-Chinchwad DC - North-West,depot,18.6298,73.7997,0,05:00,21:00,,S1
+D2,Hadapsar DC - East,depot,18.5089,73.9259,0,05:00,21:00,,S2
+D3,Katraj DC - South,depot,18.45,73.86,0,05:00,21:00,,S1
+C001,Spares Counter - Aundh,customer,18.558,73.807,4,11:00,17:00,10,D1
+C002,Dealer Workshop - Mundhwa,customer,18.53,73.93,22,10:00,16:00,20,D2
+C003,OEM Assembly Line (JIT) - Lohegaon,customer,18.589,73.92,60,06:00,09:00,30,D2
+C004,Spares Counter - Dehu Road,customer,18.716,73.737,7,11:00,17:00,10,D1
+C005,Spares Counter - Talegaon,customer,18.735,73.675,6,10:00,13:00,10,D1
+C006,Authorised Service Centre - Pimple Saudagar,customer,18.597,73.795,27,09:00,12:00,20,D1
+C007,Dealer Workshop - Ravet,customer,18.65,73.735,21,09:00,18:00,20,D1
+C008,Spares Counter - Hadapsar Industrial Estate,customer,18.5,73.94,6,10:00,13:00,10,D2
+C009,Dealer Workshop - Loni Kalbhor,customer,18.48,74.02,32,09:00,18:00,20,D2
+C010,Spares Counter - Dhanori,customer,18.599,73.91,13,10:00,13:00,10,D2
+C011,Spares Counter - Yerwada,customer,18.553,73.88,10,10:00,13:00,10,D2
+C012,Authorised Service Centre - Pune Station,customer,18.529,73.8744,11,10:00,14:00,15,D2
+C013,Spares Counter - Bavdhan,customer,18.513,73.779,5,11:00,17:00,10,D3
+C014,Dealer Workshop - Bibwewadi,customer,18.475,73.859,21,09:00,18:00,20,D3
+C015,Dealer Workshop - Chinchwad,customer,18.645,73.785,34,10:00,16:00,20,D1
+C016,Authorised Service Centre - Wanowrie,customer,18.495,73.896,16,09:00,12:00,20,D2
+C017,Dealer Workshop - Market Yard,customer,18.488,73.865,41,09:00,13:00,25,D3
+C018,Authorised Service Centre - Kothrud,customer,18.5074,73.8077,13,09:00,12:00,15,D3
+C019,Dealer Workshop - Phursungi,customer,18.475,73.968,32,10:00,16:00,25,D2
+C020,Dealer Workshop - Hinjewadi,customer,18.5912,73.738,39,09:00,13:00,20,D1
+C021,Authorised Service Centre - Pashan,customer,18.538,73.79,17,09:00,12:00,20,D1
+C022,Authorised Service Centre - Kalyani Nagar,customer,18.5463,73.9025,27,10:00,14:00,15,D2
+C023,Spares Counter - Koregaon Park,customer,18.5362,73.8938,6,11:00,17:00,10,D2
+C024,Dealer Workshop - Deccan,customer,18.5167,73.84,40,09:00,13:00,25,D3
+C025,OEM Assembly Line (JIT) - Kharadi,customer,18.551,73.94,67,06:00,09:00,30,D2
+C026,Dealer Workshop - Wagholi,customer,18.58,73.98,29,09:00,13:00,25,D2
+C027,Dealer Workshop - Balewadi,customer,18.574,73.779,15,10:00,16:00,25,D1
+C028,Dealer Workshop - Warje,customer,18.48,73.797,32,10:00,16:00,20,D3
+C029,OEM Assembly Line (JIT) - Pimpri Colony,customer,18.619,73.8,107,14:00,16:00,30,D1
+C030,Dealer Workshop - Baner,customer,18.559,73.7868,29,09:00,13:00,25,D1
+C031,Authorised Service Centre - Nigdi,customer,18.66,73.772,15,10:00,14:00,20,D1
+C032,Dealer Workshop - Kondhwa,customer,18.465,73.887,44,09:00,13:00,25,D3
+C033,Authorised Service Centre - Moshi,customer,18.684,73.847,15,09:00,12:00,15,D1
+C034,Spares Counter - Camp,customer,18.515,73.88,7,10:00,13:00,10,D2
+C035,Dealer Workshop - Tathawade,customer,18.615,73.755,29,09:00,18:00,25,D1
+C036,Dealer Workshop - Viman Nagar,customer,18.5679,73.9143,32,10:00,16:00,25,D2
+C037,Authorised Service Centre - Katraj,customer,18.4575,73.865,30,09:00,12:00,20,D3
+C038,Authorised Service Centre - Undri,customer,18.46,73.92,26,09:00,12:00,20,D2
+C039,Dealer Workshop - Akurdi,customer,18.6483,73.771,22,09:00,18:00,20,D1
+C040,Dealer Workshop - Shivajinagar,customer,18.5308,73.8475,37,10:00,16:00,25,D2
+C041,Dealer Workshop - Sinhgad Road,customer,18.478,73.82,43,09:00,18:00,20,D3
+C042,Spares Counter - Magarpatta,customer,18.513,73.929,4,11:00,17:00,10,D2
+C043,Spares Counter - Wakad,customer,18.599,73.76,7,11:00,17:00,10,D1
+C044,Spares Counter - Bhosari,customer,18.646,73.845,4,10:00,13:00,10,D1
+C045,Spares Counter - Sangvi,customer,18.58,73.81,10,10:00,13:00,10,D1
+C046,Dealer Workshop - Swargate,customer,18.5018,73.8636,34,09:00,13:00,20,D3

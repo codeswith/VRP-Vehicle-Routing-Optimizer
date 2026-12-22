@@ -1,0 +1,61 @@
+id,name,type,lat,lon,demand,tw_start,tw_end,service_min,parent
+S1,Nelamangala Manufacturing Plant (Tumakuru Rd),supplier,13.099,77.394,0,,,,
+S2,Electronic City Packaging Supplier,supplier,12.8452,77.6602,0,,,,
+D1,Peenya DC (North-West),depot,13.033,77.52,0,05:00,21:00,,S1
+D2,Whitefield DC (East),depot,12.991,77.73,0,05:00,21:00,,S1
+D3,Bommasandra DC (South),depot,12.812,77.678,0,05:00,21:00,,S2
+C001,Mini Mart - Varthur,customer,12.938,77.742,10,07:00,11:00,20,D2
+C002,Kirana Store - Sahakara Nagar,customer,13.062,77.588,16,12:00,17:00,15,D1
+C003,Wholesale Outlet - JP Nagar,customer,12.9063,77.5857,38,07:00,11:00,15,D3
+C004,Modern Trade Store - Kadugodi,customer,12.998,77.762,25,09:00,13:00,20,D2
+C005,Mini Mart - BTM Layout,customer,12.9166,77.6101,16,08:00,12:00,10,D3
+C006,Mini Mart - Sarjapur Road,customer,12.91,77.687,11,08:00,17:00,20,D2
+C007,Kirana Store - Basavanagudi,customer,12.9422,77.5738,25,08:00,12:00,10,D1
+C008,Modern Trade Store - Hoodi,customer,12.991,77.716,13,10:00,15:00,10,D2
+C009,Kirana Store - Vijayanagar,customer,12.9719,77.535,21,10:00,15:00,10,D1
+C010,Kirana Store - Dasarahalli,customer,13.042,77.513,15,08:00,17:00,10,D1
+C011,Modern Trade Store - Brookefield,customer,12.965,77.716,9,12:00,17:00,20,D2
+C012,Mini Mart - Jayanagar,customer,12.925,77.5938,19,07:00,11:00,20,D1
+C013,Supermarket - Whitefield,customer,12.9698,77.75,29,07:00,11:00,15,D2
+C014,Supermarket - Harlur,customer,12.913,77.65,34,10:00,15:00,15,D3
+C015,Kirana Store - Yeshwanthpur,customer,13.0285,77.5409,11,12:00,17:00,12,D1
+C016,Mini Mart - Yelahanka,customer,13.1007,77.5963,25,08:00,12:00,15,D1
+C017,Kirana Store - Hebbal,customer,13.0358,77.597,13,07:00,11:00,20,D1
+C018,Mini Mart - Peenya Industrial Area,customer,13.033,77.52,29,10:00,15:00,12,D1
+C019,Modern Trade Store - Hennur,customer,13.0358,77.64,30,10:00,15:00,10,D2
+C020,Mini Mart - Rajarajeshwari Nagar,customer,12.927,77.519,28,08:00,17:00,12,D1
+C021,Mini Mart - Yelahanka New Town,customer,13.1,77.59,21,10:00,15:00,15,D1
+C022,Wholesale Outlet - Bannerghatta Road,customer,12.895,77.599,45,12:00,17:00,10,D3
+C023,Wholesale Outlet - Bellandur,customer,12.9258,77.6762,31,07:00,11:00,12,D2
+C024,Supermarket - Domlur,customer,12.961,77.6387,45,08:00,17:00,20,D2
+C025,Kirana Store - Vidyaranyapura,customer,13.078,77.555,29,07:00,11:00,15,D1
+C026,Mini Mart - Thanisandra,customer,13.058,77.635,25,07:00,11:00,12,D2
+C027,Modern Trade Store - RT Nagar,customer,13.021,77.596,23,10:00,15:00,15,D1
+C028,Kirana Store - Kanakapura Road,customer,12.878,77.567,20,07:00,11:00,12,D3
+C029,Mini Mart - CV Raman Nagar,customer,12.985,77.664,20,08:00,12:00,10,D2
+C030,Kirana Store - Devanahalli,customer,13.248,77.713,22,08:00,17:00,20,D2
+C031,Modern Trade Store - Malleshwaram,customer,13.0035,77.5643,21,08:00,17:00,15,D1
+C032,Supermarket - Hoskote,customer,13.0707,77.7983,50,12:00,17:00,12,D2
+C033,Supermarket - Bidadi,customer,12.797,77.388,37,09:00,13:00,10,D1
+C034,Kirana Store - Frazer Town,customer,12.998,77.614,9,10:00,15:00,20,D1
+C035,Wholesale Outlet - Ulsoor,customer,12.981,77.62,49,10:00,15:00,20,D2
+C036,Kirana Store - Kammanahalli,customer,13.014,77.64,18,10:00,15:00,15,D2
+C037,Wholesale Outlet - Marathahalli,customer,12.9569,77.7011,36,09:00,13:00,12,D2
+C038,Supermarket - Hosur Road Silk Board,customer,12.917,77.623,41,08:00,17:00,20,D3
+C039,Mini Mart - Richmond Town,customer,12.963,77.597,16,12:00,17:00,15,D1
+C040,Mini Mart - Banashankari,customer,12.9255,77.5468,20,08:00,12:00,15,D1
+C041,Modern Trade Store - Indiranagar,customer,12.9784,77.6408,12,12:00,17:00,15,D2
+C042,Kirana Store - Shivajinagar,customer,12.9857,77.6057,22,07:00,11:00,15,D1
+C043,Mini Mart - Jalahalli,customer,13.048,77.519,22,07:00,11:00,10,D1
+C044,Kirana Store - Rajajinagar,customer,12.9916,77.552,11,08:00,12:00,20,D1
+C045,Kirana Store - KR Puram,customer,13.0035,77.696,10,09:00,13:00,12,D2
+C046,Supermarket - Mahadevapura,customer,12.991,77.697,32,12:00,17:00,10,D2
+C047,Kirana Store - Kengeri,customer,12.917,77.483,24,10:00,15:00,15,D1
+C048,Kirana Store - Banaswadi,customer,13.014,77.648,10,12:00,17:00,12,D2
+C049,Kirana Store - MG Road,customer,12.9756,77.607,11,08:00,17:00,12,D1
+C050,Modern Trade Store - Bommanahalli,customer,12.9081,77.6244,12,12:00,17:00,12,D3
+C051,Modern Trade Store - Nagarbhavi,customer,12.96,77.511,17,10:00,15:00,15,D1
+C052,Mini Mart - Koramangala,customer,12.9352,77.6245,9,07:00,11:00,10,D2
+C053,Supermarket - HSR Layout,customer,12.9116,77.6389,32,09:00,13:00,10,D3
+C054,Kirana Store - Electronic City,customer,12.8452,77.6602,14,08:00,12:00,20,D3
+C055,Modern Trade Store - Anekal,customer,12.709,77.696,27,08:00,12:00,20,D3

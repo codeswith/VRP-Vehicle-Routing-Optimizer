@@ -1,0 +1,56 @@
+id,name,type,lat,lon,demand,tw_start,tw_end,service_min,parent
+S1,Sriperumbudur Beverage Plant,supplier,12.96,79.942,0,,,,
+S2,Ennore Port Warehouse,supplier,13.23,80.325,0,,,,
+D1,Ambattur DC - North-West,depot,13.1143,80.1548,0,05:00,21:00,,S1
+D2,Guindy DC - Central,depot,13.0067,80.2206,0,05:00,21:00,,S1
+D3,Sholinganallur DC - OMR South,depot,12.901,80.2279,0,05:00,21:00,,S2
+C001,Kirana Store - Thoraipakkam,customer,12.94,80.236,25,08:00,17:00,10,D3
+C002,Supermarket - Manali,customer,13.167,80.26,49,07:00,12:00,25,D1
+C003,Restaurant / Hotel (HoReCa) - Porur,customer,13.0382,80.1565,28,07:00,11:00,20,D2
+C004,Supermarket - Ashok Nagar,customer,13.037,80.212,44,08:00,14:00,25,D2
+C005,Kirana Store - Washermanpet,customer,13.118,80.289,13,08:00,17:00,10,D2
+C006,Kirana Store - Thirumangalam,customer,13.085,80.202,17,08:00,17:00,12,D1
+C007,College / Office Canteen - Tondiarpet,customer,13.126,80.29,26,08:00,11:00,10,D1
+C008,Kirana Store - Padi,customer,13.1,80.185,21,06:00,11:00,12,D1
+C009,Kirana Store - Besant Nagar,customer,13.0003,80.2668,23,07:00,12:00,10,D2
+C010,Wholesale Outlet - Alandur,customer,13.003,80.201,49,06:00,16:00,30,D2
+C011,Restaurant / Hotel (HoReCa) - Pammal,customer,12.97,80.135,34,07:00,11:00,20,D2
+C012,Kirana Store - Mogappair,customer,13.085,80.17,10,07:00,12:00,12,D1
+C013,Restaurant / Hotel (HoReCa) - Saidapet,customer,13.0213,80.2231,17,06:00,10:00,20,D2
+C014,Restaurant / Hotel (HoReCa) - Perambur,customer,13.1186,80.233,36,07:00,11:00,20,D1
+C015,Restaurant / Hotel (HoReCa) - T Nagar,customer,13.0418,80.2341,36,07:00,11:00,15,D2
+C016,Wholesale Outlet - Ambattur Estate,customer,13.098,80.16,67,06:00,16:00,25,D1
+C017,Supermarket - Tambaram,customer,12.9249,80.1,36,08:00,14:00,20,D3
+C018,Restaurant / Hotel (HoReCa) - Kodambakkam,customer,13.052,80.225,27,07:00,11:00,20,D2
+C019,Kirana Store - Pallavaram,customer,12.9675,80.1491,22,07:00,12:00,12,D2
+C020,College / Office Canteen - Selaiyur,customer,12.905,80.14,25,08:00,11:00,10,D3
+C021,Wholesale Outlet - Guindy Industrial Estate,customer,13.01,80.215,69,06:00,16:00,25,D2
+C022,Kirana Store - Medavakkam,customer,12.92,80.192,12,06:00,11:00,10,D3
+C023,Kirana Store - Kotturpuram,customer,13.018,80.242,13,07:00,12:00,12,D2
+C024,Kirana Store - Kilpauk,customer,13.0836,80.243,21,08:00,17:00,12,D2
+C025,Supermarket - Maraimalai Nagar,customer,12.795,80.025,40,07:00,12:00,20,D3
+C026,Supermarket - Poonamallee,customer,13.0473,80.0945,57,08:00,14:00,25,D1
+C027,Kirana Store - Mandaveli,customer,13.027,80.26,11,07:00,12:00,12,D2
+C028,Kirana Store - Anna Nagar,customer,13.085,80.2101,10,06:00,11:00,12,D1
+C029,Kirana Store - Guduvanchery,customer,12.843,80.06,18,08:00,17:00,10,D3
+C030,Kirana Store - Avadi,customer,13.1067,80.1098,12,08:00,17:00,10,D1
+C031,Wholesale Outlet - Thiruvottiyur,customer,13.16,80.3,46,06:00,16:00,25,D1
+C032,Supermarket - Koyambedu,customer,13.0694,80.1948,34,08:00,14:00,25,D1
+C033,Supermarket - Kovilambakkam,customer,12.942,80.2,45,07:00,12:00,20,D3
+C034,College / Office Canteen - Siruseri,customer,12.825,80.227,26,08:00,11:00,10,D3
+C035,Kirana Store - Thiruvanmiyur,customer,12.983,80.2594,12,06:00,11:00,12,D2
+C036,Restaurant / Hotel (HoReCa) - Nungambakkam,customer,13.0569,80.2425,30,06:00,10:00,15,D2
+C037,Kirana Store - Adyar,customer,13.0012,80.2565,24,07:00,12:00,10,D2
+C038,Restaurant / Hotel (HoReCa) - Vadapalani,customer,13.05,80.212,15,07:00,11:00,15,D2
+C039,Restaurant / Hotel (HoReCa) - Triplicane,customer,13.05,80.279,23,07:00,11:00,15,D2
+C040,Kirana Store - Sholinganallur,customer,12.901,80.2279,15,08:00,17:00,12,D3
+C041,Restaurant / Hotel (HoReCa) - Villivakkam,customer,13.108,80.21,34,06:00,10:00,15,D1
+C042,College / Office Canteen - Perungudi,customer,12.965,80.2461,19,07:00,10:00,10,D2
+C043,Kirana Store - Egmore,customer,13.0732,80.2609,8,06:00,11:00,12,D2
+C044,Supermarket - Madhavaram,customer,13.148,80.23,36,08:00,14:00,25,D1
+C045,Restaurant / Hotel (HoReCa) - Mylapore,customer,13.0368,80.2676,38,07:00,11:00,20,D2
+C046,Kirana Store - Velachery,customer,12.9815,80.218,11,06:00,11:00,12,D2
+C047,Kirana Store - Kelambakkam,customer,12.79,80.22,14,07:00,12:00,10,D3
+C048,Supermarket - Navalur,customer,12.846,80.226,50,08:00,14:00,20,D3
+C049,College / Office Canteen - Royapuram,customer,13.113,80.295,15,08:00,11:00,10,D2
+C050,Supermarket - Chromepet,customer,12.9516,80.1462,35,08:00,14:00,25,D2

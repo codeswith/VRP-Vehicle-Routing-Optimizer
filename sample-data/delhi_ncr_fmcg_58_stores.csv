@@ -1,0 +1,64 @@
+id,name,type,lat,lon,demand,tw_start,tw_end,service_min,parent
+S1,Manesar Manufacturing Plant,supplier,28.354,76.936,0,,,,
+S2,Greater Noida Packaging Supplier,supplier,28.4744,77.504,0,,,,
+D1,Gurugram DC (Udyog Vihar),depot,28.502,77.085,0,05:00,21:00,,S1
+D2,Noida DC (Sector 63),depot,28.627,77.379,0,05:00,21:00,,S2
+D3,Delhi North DC (Narela),depot,28.853,77.092,0,05:00,21:00,,S1
+C001,Supermarket - Chandni Chowk,customer,28.6506,77.2303,28,07:00,11:00,10,D3
+C002,Supermarket - Ballabgarh,customer,28.34,77.319,55,09:00,13:00,20,D2
+C003,Kirana Store - Sushant Lok,customer,28.462,77.071,8,08:00,17:00,10,D1
+C004,Kirana Store - Gurugram Sector 56,customer,28.424,77.106,9,10:00,15:00,20,D1
+C005,Modern Trade Store - Noida Sector 62,customer,28.627,77.365,20,10:00,15:00,10,D2
+C006,Mini Mart - Rajouri Garden,customer,28.6492,77.1219,14,08:00,17:00,15,D3
+C007,Supermarket - Saket,customer,28.5245,77.2066,37,09:00,13:00,10,D1
+C008,Modern Trade Store - Preet Vihar,customer,28.641,77.295,11,08:00,12:00,12,D2
+C009,Mini Mart - Raj Nagar Extension,customer,28.69,77.44,8,07:00,11:00,20,D2
+C010,Wholesale Outlet - Indirapuram,customer,28.645,77.368,33,08:00,17:00,12,D2
+C011,Supermarket - Paschim Vihar,customer,28.6685,77.104,34,08:00,17:00,12,D3
+C012,Supermarket - Vikaspuri,customer,28.643,77.07,40,07:00,11:00,20,D1
+C013,Supermarket - Model Town,customer,28.716,77.193,34,07:00,11:00,15,D3
+C014,Modern Trade Store - Dwarka Sector 10,customer,28.581,77.0575,26,09:00,13:00,10,D1
+C015,Kirana Store - Greater Kailash,customer,28.5483,77.234,20,12:00,17:00,10,D1
+C016,Kirana Store - Mukherjee Nagar,customer,28.706,77.209,12,08:00,12:00,20,D3
+C017,Kirana Store - Faridabad Sector 15,customer,28.409,77.314,27,09:00,13:00,15,D2
+C018,Supermarket - Manesar Town,customer,28.36,76.94,30,07:00,11:00,12,D1
+C019,Mini Mart - Green Park,customer,28.5594,77.2063,15,07:00,11:00,15,D1
+C020,Supermarket - Okhla Phase 1,customer,28.5355,77.275,42,08:00,12:00,20,D2
+C021,Wholesale Outlet - Vaishali,customer,28.645,77.34,32,10:00,15:00,12,D2
+C022,Mini Mart - Shahdara,customer,28.6735,77.289,17,08:00,12:00,12,D2
+C023,Mini Mart - Gurugram Golf Course Rd,customer,28.44,77.1,13,08:00,17:00,12,D1
+C024,Mini Mart - Noida Sector 137,customer,28.512,77.406,20,10:00,15:00,10,D2
+C025,Supermarket - Janakpuri,customer,28.6219,77.0878,31,07:00,11:00,10,D1
+C026,Supermarket - Noida Sector 18,customer,28.57,77.321,36,08:00,12:00,20,D2
+C027,Kirana Store - Bawana,customer,28.798,77.045,27,10:00,15:00,15,D3
+C028,Supermarket - Karol Bagh,customer,28.6519,77.1909,51,07:00,11:00,12,D3
+C029,Kirana Store - Noida Sector 50,customer,28.57,77.36,25,08:00,17:00,10,D2
+C030,Kirana Store - Civil Lines,customer,28.681,77.225,14,08:00,17:00,10,D3
+C031,Kirana Store - Najafgarh,customer,28.609,76.979,21,10:00,15:00,12,D1
+C032,Kirana Store - Connaught Place,customer,28.6315,77.2167,13,09:00,13:00,15,D3
+C033,Supermarket - Nehru Place,customer,28.5491,77.2518,32,07:00,11:00,15,D2
+C034,Kirana Store - Greater Noida Alpha 1,customer,28.473,77.509,22,09:00,13:00,12,D2
+C035,Mini Mart - Badarpur,customer,28.493,77.304,8,10:00,15:00,15,D2
+C036,Mini Mart - Lajpat Nagar,customer,28.5677,77.2433,9,07:00,11:00,10,D2
+C037,Supermarket - Gurugram Sector 14,customer,28.465,77.03,51,09:00,13:00,15,D1
+C038,Kirana Store - Rohini Sector 7,customer,28.715,77.112,10,07:00,11:00,20,D3
+C039,Mini Mart - Vasant Kunj,customer,28.52,77.158,9,08:00,17:00,12,D1
+C040,Wholesale Outlet - Hauz Khas,customer,28.5494,77.2001,38,09:00,13:00,10,D1
+C041,Mini Mart - Faridabad NIT,customer,28.392,77.31,10,10:00,15:00,10,D2
+C042,Modern Trade Store - Pitampura,customer,28.7,77.1315,26,07:00,11:00,20,D3
+C043,Supermarket - Vasundhara,customer,28.66,77.37,28,12:00,17:00,10,D2
+C044,Kirana Store - Badshahpur,customer,28.398,77.056,28,07:00,11:00,15,D1
+C045,Modern Trade Store - Gurugram Sector 82,customer,28.389,76.997,18,10:00,15:00,20,D1
+C046,Supermarket - Gurugram Sohna Road,customer,28.417,77.04,54,12:00,17:00,10,D1
+C047,Supermarket - Sahibabad,customer,28.674,77.355,44,07:00,11:00,15,D2
+C048,Mini Mart - Mayur Vihar,customer,28.6086,77.295,23,07:00,11:00,12,D2
+C049,Modern Trade Store - Laxmi Nagar,customer,28.6304,77.277,11,10:00,15:00,20,D2
+C050,Kirana Store - Palam Vihar,customer,28.51,77.02,8,09:00,13:00,15,D1
+C051,Kirana Store - Gurugram MG Road,customer,28.48,77.08,27,08:00,12:00,12,D1
+C052,Mini Mart - Noida Sector 76,customer,28.564,77.387,18,08:00,17:00,20,D2
+C053,Supermarket - Mangolpuri,customer,28.695,77.082,35,09:00,13:00,20,D3
+C054,Mini Mart - Kaushambi,customer,28.645,77.323,14,08:00,17:00,20,D2
+C055,Wholesale Outlet - Faridabad Sector 16,customer,28.414,77.32,52,08:00,12:00,12,D2
+C056,Supermarket - Gurugram DLF Phase 3,customer,28.493,77.098,46,09:00,13:00,12,D1
+C057,Kirana Store - Dadri,customer,28.556,77.554,23,09:00,13:00,10,D2
+C058,Mini Mart - Burari,customer,28.755,77.2,16,08:00,12:00,10,D3
